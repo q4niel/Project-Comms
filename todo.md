@@ -10,15 +10,65 @@
 
 ## Timeline
 - Body language
+  - move hand around 
+  - point 
+  - touch Anders 
+  - touch birb
 - Mouth sounds
+  - scream
 - Wall paintings
+  - paint 
+  - remove paint 
+  - switch color 
 - Proper speach
+  - mic input 
 - Smoke signals
+  - ignite 
+  - shake blanket 
+  - extinguish 
+  - get burned 
+  - burn objects 
 - Stone tablets
+  - look 
+  - zoom
+  - rotate 
+  - read 
+  - flip  
 - Letters
+  - read 
+  - write 
+  - seal
+  - save 
+  - give birb 
 - Carrier pigeon
+  - give birb letter 
+  - recieve letter
+  - pick up birb 
+  - throw birb in fire 
+  - eat birb 
+  - feed birb to Anders  
 - Typewriter
+  - lift 
+  - type 
+  - swap rows 
+  - switch paper 
 - Landline phone
+  - dail 
+  - call
+  - awnser 
+  - talk 
 - Radio
+  - knobs 
+  - tune 
+  - listen
+  - speak
+  - turn on  
 - Computer
+  - open/close 
+  - bootlogo
+  - type 
+  - game?
 - Handheld phone
+  - call 
+  - write 
+  - game?
